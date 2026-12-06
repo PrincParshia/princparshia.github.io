@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 06:55:02 UTC",
+    "updated": "2026-12-06 20:13:01 UTC",
     "type": "resourcePack",
     "name": "Bare Bones - 3D Mace",
     "description": "Three dimensional mace model!",
@@ -11,7 +11,7 @@
         "items",
         "realistic"
     ],
-    "modrinthDownloads": 79200,
-    "curseforgeDownloads": 30719,
-    "totalDownloads": 109919
+    "modrinthDownloads": 79235,
+    "curseforgeDownloads": 30726,
+    "totalDownloads": 109961
 }
