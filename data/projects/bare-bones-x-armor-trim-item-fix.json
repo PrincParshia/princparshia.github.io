@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-07 07:29:05 UTC",
+    "updated": "2026-12-08 01:42:56 UTC",
     "type": "resourcePack",
     "name": "Bare Bones x Armor Trim Item Fix",
     "description": "Redesigns armor trim item textures to align with the Bare Bones aesthetic, ensuring a cohesive visual experience.",
@@ -9,7 +9,7 @@
         "16x",
         "items"
     ],
-    "modrinthDownloads": 35974,
-    "curseforgeDownloads": 6473,
-    "totalDownloads": 42447
+    "modrinthDownloads": 35986,
+    "curseforgeDownloads": 6475,
+    "totalDownloads": 42461
 }
