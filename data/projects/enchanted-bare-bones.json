@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-12 05:38:00 UTC",
+    "updated": "2026-12-12 21:54:05 UTC",
     "type": "resourcePack",
     "name": "Enchanted Bare Bones",
     "description": "Introduces smooth animations and glowing emissive effects to items, adding magic while preserving the minimalist look of Bare Bones.",
@@ -11,7 +11,7 @@
         "items",
         "simplistic"
     ],
-    "modrinthDownloads": 42571,
+    "modrinthDownloads": 42612,
     "curseforgeDownloads": 2850,
-    "totalDownloads": 45421
+    "totalDownloads": 45462
 }
