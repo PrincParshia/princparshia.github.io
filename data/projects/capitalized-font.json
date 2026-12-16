@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-15 09:54:06 UTC",
+    "updated": "2026-12-16 05:47:51 UTC",
     "type": "resourcePack",
     "name": "Capitalized Font",
     "description": "Uniform capitalization across all letters!",
@@ -9,7 +9,7 @@
         "16x",
         "fonts"
     ],
-    "modrinthDownloads": 21393,
-    "curseforgeDownloads": 32078,
-    "totalDownloads": 53471
+    "modrinthDownloads": 21405,
+    "curseforgeDownloads": 32104,
+    "totalDownloads": 53509
 }
