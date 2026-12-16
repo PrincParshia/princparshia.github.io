@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-16 16:56:50 UTC",
+    "updated": "2026-12-16 23:54:15 UTC",
     "type": "resourcePack",
     "name": "Bare Bones - Bushy Leaves",
     "description": "Enhances the leaves textures in Bare Bones with more detail and style, improving the visual appeal while keeping the minimalist design.",
@@ -10,7 +10,7 @@
         "blocks",
         "environment"
     ],
-    "modrinthDownloads": 2977,
+    "modrinthDownloads": 2979,
     "curseforgeDownloads": 4117,
-    "totalDownloads": 7094
+    "totalDownloads": 7096
 }
