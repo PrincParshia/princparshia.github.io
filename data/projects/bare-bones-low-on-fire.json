@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 12:43:49 UTC",
+    "updated": "2026-12-17 21:55:48 UTC",
     "type": "resourcePack",
     "name": "Bare Bones - Low On Fire",
     "description": "Reduces the fire height when burning!",
@@ -10,7 +10,7 @@
         "tweaks",
         "utility"
     ],
-    "modrinthDownloads": 190414,
-    "curseforgeDownloads": 47647,
-    "totalDownloads": 238061
+    "modrinthDownloads": 190496,
+    "curseforgeDownloads": 47650,
+    "totalDownloads": 238146
 }
