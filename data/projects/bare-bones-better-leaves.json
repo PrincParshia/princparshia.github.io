@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-21 14:46:02 UTC",
+    "updated": "2026-12-22 00:17:14 UTC",
     "type": "resourcePack",
     "name": "Bare Bones - Better Leaves",
     "description": "Enhance leaf visuals!",
@@ -10,7 +10,7 @@
         "blocks",
         "environment"
     ],
-    "modrinthDownloads": 316036,
-    "curseforgeDownloads": 4749,
-    "totalDownloads": 320785
+    "modrinthDownloads": 316183,
+    "curseforgeDownloads": 4752,
+    "totalDownloads": 320935
 }
