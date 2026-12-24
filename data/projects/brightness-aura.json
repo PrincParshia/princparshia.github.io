@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-24 05:40:03 UTC",
+    "updated": "2026-12-24 13:35:45 UTC",
     "type": "mod",
     "name": "Brightness Aura",
     "description": "Darkness? Never heard of it",
@@ -15,7 +15,7 @@
         "game-mechanics",
         "magic"
     ],
-    "modrinthDownloads": 63080,
+    "modrinthDownloads": 63092,
     "curseforgeDownloads": 14313,
-    "totalDownloads": 77393
+    "totalDownloads": 77405
 }
