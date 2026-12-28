@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-27 22:00:22 UTC",
+    "updated": "2026-12-28 05:43:38 UTC",
     "type": "resourcePack",
     "name": "Bare Bones - Connected Glass",
     "description": "Makes glass blocks and panes connect seamlessly!",
@@ -10,7 +10,7 @@
         "blocks",
         "tweaks"
     ],
-    "modrinthDownloads": 398291,
-    "curseforgeDownloads": 131812,
-    "totalDownloads": 530103
+    "modrinthDownloads": 398396,
+    "curseforgeDownloads": 131845,
+    "totalDownloads": 530241
 }
