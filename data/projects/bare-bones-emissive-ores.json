@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-29 14:49:00 UTC",
+    "updated": "2026-12-29 23:19:39 UTC",
     "type": "resourcePack",
     "name": "Bare Bones - Emissive Ores",
     "description": "Adds glowing emissive effects to ores, enhancing their appearance while maintaining the minimalist style of the Bare Bones pack.",
@@ -11,7 +11,7 @@
         "themed",
         "blocks"
     ],
-    "modrinthDownloads": 78775,
-    "curseforgeDownloads": 21935,
-    "totalDownloads": 100710
+    "modrinthDownloads": 78803,
+    "curseforgeDownloads": 21940,
+    "totalDownloads": 100743
 }
